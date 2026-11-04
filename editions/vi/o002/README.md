@@ -8,7 +8,6 @@ minh toán học.
 
 ## Đọc và tải xuống
 
-- [Bản ghi Zenodo và DOI](https://doi.org/10.5281/zenodo.23048244)
 - [Bản phát hành GitHub](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/tag/o002-vi-2026.09.30)
 - [PDF để đọc và in](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.09.30/01_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap.pdf)
 - [LaTeX tích lũy tải trực tiếp](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.09.30/02_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap.tex)
@@ -19,10 +18,10 @@ minh toán học.
 HTML/EPUB là bề mặt ưu tiên cho công nghệ hỗ trợ. PDF đã được kiểm tra trực
 quan từng trang nhưng không được tuyên bố là PDF gắn thẻ.
 
-## Nguồn, giấy phép và công bố hỗ trợ AI
+## Nguồn, giấy phép và bản dịch bằng AI
 
-Bản dịch dựa trên bản tiếng Indonesia O002 phiên bản `2026.08.22.1`, DOI
-[`10.5281/zenodo.22053905`](https://doi.org/10.5281/zenodo.22053905), commit
+Bản dịch dựa trên bản tiếng Indonesia O002 phiên bản `2026.08.22.1`
+([mathematical-computing-reproducible-experiments-id](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/tag/v2026.08.22.1)), commit
 `403e93a6d8bdadbcd42385981bbe4b39577ca069`. Văn bản và bản dịch dùng giấy phép
 CC BY-SA 4.0; mã gốc và mã sửa đổi dùng giấy phép MIT; runtime và phụ thuộc giữ
 giấy phép riêng ghi trong gói phát hành.

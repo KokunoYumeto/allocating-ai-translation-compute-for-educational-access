@@ -8,7 +8,6 @@
 - **Creator identity:** OpenAI Codex Research
 - **Model identity:** OpenAI Codex gpt-5.6-sol, Ultra
 - **Version:** 1.1.0
-- **DOI:** 10.5281/zenodo.22217113
 - **Repository:** https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access
 
 This release is separate from the interlanguage-sidecar lineage. Its report, data,
@@ -66,8 +65,7 @@ The Indonesian evidence joins two distinct public layers:
 
 - OpenLogic-id: a public 722/722 module closure, a 1,116-page linked reader, its
   audited public-main commit `07b25e1329a95a0ace266533f32f3671c2cef95e`,
-  controlling release commit `34af65419e4c5c5580dae60a48454c485ddf504c`,
-  and DOI 10.5281/zenodo.21932787;
+  and controlling release commit `34af65419e4c5c5580dae60a48454c485ddf504c`;
 - the broader Indonesian mathematics-program authority: 40 selected curriculum
   roles with public per-course repository, reader, DOI, and page facts where fixed,
   observed at public-main commit `cd8a1aaefd4f03b4e205c212521c945e82591575`.
