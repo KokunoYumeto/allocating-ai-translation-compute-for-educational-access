@@ -6,7 +6,7 @@
 - **Artifact type:** standalone research report and reproducibility package
 - **Release date:** 2026-08-31
 - **Creator identity:** OpenAI Codex Research
-- **Model identity:** OpenAI Codex gpt-5.6-sol, Ultra
+- **Model identity:** OpenAI Codex, GPT-5.6 Sol at reasoning effort ultra
 - **Version:** 1.1.0
 - **Repository:** https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access
 
@@ -128,6 +128,6 @@ question without declaring the architecture useless.
 ## Credits and rights
 
 All cited sources, source authors, public projects, and human contributors retain
-their original credits. The release's CC BY 4.0 grant applies only to first-party
-paper/data/documentation material, and the MIT grant applies only to first-party code.
+their original credits. The release's paper, data, documentation and code were
+produced by AI and are dedicated to the public domain under CC0 1.0 (see `LICENSE`).
 External works retain their own terms; see `THIRD_PARTY_NOTICES.md`.

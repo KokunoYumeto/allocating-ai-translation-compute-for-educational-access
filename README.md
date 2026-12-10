@@ -10,9 +10,9 @@ worth of languages or communities.
 
 ## How it was made
 
-The research is AI-produced: OpenAI Codex models did the source discovery, evidence reconciliation, literature
+The research is AI-produced: OpenAI Codex models, at reasoning effort ultra, did the source discovery, evidence reconciliation, literature
 synthesis, population and curriculum crosswalks, model specification, scenario analysis, drafting, code and checks.
-The provenance record of the release of 31 August 2026 names OpenAI Codex GPT-5.6 Sol (Ultra)
+The provenance record of the release of 31 August 2026 names OpenAI Codex GPT-5.6 Sol at reasoning effort ultra
 ([PROVENANCE.md](PROVENANCE.md)). That release registered 83 source records supporting 477 dated population
 observations; each source record keeps its title, authority, date, measure, URL and limitations. Validation receipts
 for the papers, tables and readers are in the repository (for example `PACKAGE_VALIDATION_PUBLIC_v2.json` and the
@@ -77,6 +77,8 @@ Haspelmath and Sebastian Bank), and the open textbooks of OpenStax and the Open 
 
 ## Rights
 
-The original analysis, tables and documentation are licensed CC BY 4.0 ([LICENSE](LICENSE)); the code in `scripts/`
-is MIT-licensed ([CODE_LICENSE](CODE_LICENSE)). Included OpenStax material keeps its CC BY-NC-SA 4.0 licence and its
-credits, and the cited sources keep their own rights.
+Everything here that was produced by AI, the papers, notebook, tables, data, readers, documentation and the code in
+`scripts/`, has no human author and, in our understanding, is not protected by copyright; where any right exists
+nonetheless, it is dedicated to the public domain under CC0 1.0 ([LICENSE](LICENSE), [CODE_LICENSE](CODE_LICENSE)), in
+every version. Included OpenStax material keeps its CC BY-NC-SA 4.0 licence and its credits, and the cited sources and
+third-party data, such as Glottolog's, keep their own rights.

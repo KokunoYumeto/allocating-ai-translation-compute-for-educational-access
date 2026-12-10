@@ -758,9 +758,7 @@ educational access.
 Research synthesis, analysis, deterministic data generation, drafting and document
 production used **OpenAI Codex gpt-5.6-sol, Ultra**. The model identity does not replace
 the authorities cited below. Original source authors, OpenStax/Open Logic contributors,
-public-program contributors and human contributors retain their credits. First-party
-paper and data are intended for CC BY 4.0 release; first-party code is intended for
-MIT release; third-party material retains its own terms.
+public-program contributors and human contributors retain their credits. First-party paper, data and code are dedicated to the public domain under CC0 1.0; third-party material retains its own terms.
 
 ## References
 
