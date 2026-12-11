@@ -63,7 +63,7 @@ Supplements and earlier research:
   (8,618 language-level entries from Glottolog 5.3) and the [dated changes](research/working-notebook/CHANGELOG.md).
 - [editions/vi/o002](editions/vi/o002/README.md): a Vietnamese edition of the course *Mathematical Computing and
   Reproducible Experiments* (release
-  [o002-vi-2026.09.30](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/tag/o002-vi-2026.09.30)).
+  [o002-vi-2026.12.11](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/tag/o002-vi-2026.12.11)).
 - [scripts](scripts): the code that builds the tables, readers and checks ([requirements.txt](requirements.txt)).
 
 ## Sources and credits

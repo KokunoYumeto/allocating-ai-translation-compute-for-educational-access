@@ -8,12 +8,12 @@ minh toán học.
 
 ## Đọc và tải xuống
 
-- [Bản phát hành GitHub](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/tag/o002-vi-2026.09.30)
-- [PDF để đọc và in](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.09.30/01_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap.pdf)
-- [LaTeX tích lũy tải trực tiếp](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.09.30/02_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap.tex)
-- [ZIP nguồn hoàn chỉnh](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.09.30/03_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap_nguon-day-du.zip)
-- [Gói đọc HTML ngoại tuyến](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.09.30/04_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap_goi-doc-ngoai-tuyen.zip)
-- [EPUB](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.09.30/05_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap.epub)
+- [Bản phát hành GitHub](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/tag/o002-vi-2026.12.11)
+- [PDF để đọc và in](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.12.11/01_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap.pdf)
+- [LaTeX tích lũy tải trực tiếp](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.12.11/02_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap.tex)
+- [ZIP nguồn hoàn chỉnh](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.12.11/03_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap_nguon-day-du.zip)
+- [Gói đọc HTML ngoại tuyến](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.12.11/04_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap_goi-doc-ngoai-tuyen.zip)
+- [EPUB](https://github.com/KokunoYumeto/allocating-ai-translation-compute-for-educational-access/releases/download/o002-vi-2026.12.11/05_Tinh-toan-toan-hoc-va-thi-nghiem-co-the-tai-lap.epub)
 
 HTML/EPUB là bề mặt ưu tiên cho công nghệ hỗ trợ. PDF đã được kiểm tra trực
 quan từng trang nhưng không được tuyên bố là PDF gắn thẻ.
